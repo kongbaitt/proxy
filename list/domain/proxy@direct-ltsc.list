@@ -136,7 +136,6 @@ alt5-mtalk.google.com
 alt6-mtalk.google.com
 alt7-mtalk.google.com
 alt8-mtalk.google.com
-android.apis.google.com
 +.cache-management-prod.google.com
 +.redirector.c.chat.google.com
 +.c.android.clients.google.com
@@ -159,8 +158,6 @@ mtalk4.google.com
 +.dg-meta.video.google.com
 +.clickserver.googleads.com
 +.clientservices.googleapis.com
-device-provisioning.googleapis.com
-firebaseinstallations.googleapis.com
 +.fontfiles.googleapis.com
 +.fonts.googleapis.com
 +.imasdk.googleapis.com
