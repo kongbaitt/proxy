@@ -36,6 +36,7 @@
 +.trae.ai
 +.tripo3d.ai
 +.typesafe.ai
++.vibes.ai
 +.x.ai
 +.youmind.ai
 +.claude.app
@@ -135,9 +136,12 @@ notebooklm-pa.googleapis.com
 +.groq.com
 +.gemini.gstatic.com
 +.langchain.com
++.llama.com
 +.magnific.com
 +.manuscdn.com
 +.marscode.com
++.ai.meta.com
++.aidemos.meta.com
 +.metaaiusercontent.com
 +.metaaivm.com
 +.copilot.microsoft.com
